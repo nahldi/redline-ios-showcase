@@ -1,0 +1,33 @@
+/Redline.xcodeproj/
+/DerivedData/
+/dist/
+/.build/
+/install/Redline.ipa
+/install/Redline.ipa.sha256
+.DS_Store
+xcuserdata/
+*.xcresult
+
+# Personal recordings, exported trips, and local databases
+*.redlinebackup
+*.gpx
+*.csv
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Local credentials and signing materials
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.pem
+*.key
+
